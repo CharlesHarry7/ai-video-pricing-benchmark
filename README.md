@@ -50,9 +50,25 @@ Instead of generating every take at 1080p/4K or paying $30–$99/mo across separ
 
 ---
 
-## 4. Machine-Readable Datasets in This Repo
+## 4. Machine-Readable Datasets & CLI Estimator in This Repo
 
 - [`video-model-costs-2026-12.csv`](./video-model-costs-2026-12.csv) — Per-clip credit & USD benchmark across 18 live video models (sourced live from `https://aivd.ai/video-model-costs.csv`).
 - [`ai-video-pricing-2026-12.csv`](./ai-video-pricing-2026-12.csv) — Full duration × resolution per-second matrix (sourced live from `https://aivd.ai/ai-video-pricing.csv`).
+- [`data/video-model-costs-2026.csv`](./data/video-model-costs-2026.csv) & [`data/video-model-costs-2026.json`](./data/video-model-costs-2026.json) — Clean structured per-second & per-clip tables used by the CLI below.
+- [`estimate.py`](./estimate.py) — Zero-dependency Python CLI to estimate single-clip or multi-shot ad budgets across all live models:
 
-*License: CC0 / Public Domain for the benchmark tables & CSV snapshots. Verified December 25, 2026.*
+```bash
+python3 estimate.py --seconds 5 --resolution 1080p
+python3 estimate.py --seconds 5 --clips 6 --audio
+```
+
+## 5. Deep 2026 Cost & Model Guides
+
+- [Seedance 2.6 Pricing & 4K Cost Per Clip (2026)](https://aivd.ai/blog/seedance-2-6-pricing-and-4k-cost-per-clip?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [Kling 4.5 Pricing & Cost Per Second (480p Draft vs 1080p Up to 45s)](https://aivd.ai/blog/kling-4-5-pricing-cost-per-second-guide?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [Seedance 2.6 vs Kling 4.5: 4K Audio vs 45s Motion & Cost Per Clip](https://aivd.ai/blog/seedance-2-6-vs-kling-4-5-benchmark-pricing?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [HappyWan AI Video Pricing & Native Audio Breakdown](https://aivd.ai/blog/happywan-ai-video-pricing-and-cost-guide?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [Higgsfield AI Pricing vs Pay-As-You-Go Alternatives (2026)](https://aivd.ai/blog/higgsfield-ai-pricing-vs-pay-as-you-go-alternatives?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- **Try without a subscription:** [$4.9 Trial Pack (375 credits, 1-year validity, Alipay/WeChat/Apple Pay/Card)](https://aivd.ai/pricing?buy=prod_aivd_pack_trial&utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+
+*License: CC0 / Public Domain for the benchmark tables & CSV snapshots; MIT for `estimate.py`. Verified December 25, 2026.*

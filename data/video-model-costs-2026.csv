@@ -1,0 +1,35 @@
+model,vendor,resolution,native_audio,credits_per_sec,min_seconds,min_clip_credits,pack_usd_low,pack_usd_high,pro_monthly_usd,pro_yearly_usd,verified_date,url
+Grok Imagine,xAI,480p,false,6,1,6,0.07,0.08,0.06,0.04,2026-12-25,https://aivd.ai/models/grok-imagine
+Grok Imagine,xAI,720p,false,9,1,9,0.10,0.12,0.09,0.07,2026-12-25,https://aivd.ai/models/grok-imagine
+Wan 3.0,Alibaba,480p,true,6,2,12,0.13,0.16,0.12,0.09,2026-12-25,https://aivd.ai/models/wan-3-0
+Wan 3.0,Alibaba,720p,true,11,2,22,0.24,0.29,0.21,0.16,2026-12-25,https://aivd.ai/models/wan-3-0
+Wan 3.0,Alibaba,1080p,true,23,2,46,0.51,0.60,0.45,0.34,2026-12-25,https://aivd.ai/models/wan-3-0
+HappyWan,HappyWan,480p,true,8,2,16,0.18,0.21,0.16,0.12,2026-12-25,https://aivd.ai/models/happywan
+HappyWan,HappyWan,720p,true,15,2,30,0.33,0.39,0.29,0.22,2026-12-25,https://aivd.ai/models/happywan
+HappyWan,HappyWan,1080p,true,31,2,62,0.69,0.81,0.60,0.46,2026-12-25,https://aivd.ai/models/happywan
+Kling 4.5,Kuaishou,480p,false,8,3,24,0.27,0.31,0.23,0.18,2026-12-25,https://aivd.ai/models/kling-4-5
+Kling 4.5,Kuaishou,1080p,false,32,3,96,1.07,1.25,0.93,0.72,2026-12-25,https://aivd.ai/models/kling-4-5
+Vidu Q4,Shengshu,540p,true,9,3,27,0.30,0.35,0.26,0.20,2026-12-25,https://aivd.ai/models/vidu-q4
+Vidu Q4,Shengshu,720p,true,18,3,54,0.60,0.71,0.52,0.40,2026-12-25,https://aivd.ai/models/vidu-q4
+Vidu Q4,Shengshu,1080p,true,23,3,69,0.77,0.90,0.67,0.52,2026-12-25,https://aivd.ai/models/vidu-q4
+Vidu Q4,Shengshu,4k,true,75,3,225,2.50,2.94,2.18,1.68,2026-12-25,https://aivd.ai/models/vidu-q4
+Veo 3.1 Lite,Google,720p,true,10,4,40,0.44,0.52,0.39,0.30,2026-12-25,https://aivd.ai/models/veo-3-1-lite
+Veo 3.1 Lite,Google,1080p,true,15,4,60,0.67,0.78,0.58,0.45,2026-12-25,https://aivd.ai/models/veo-3-1-lite
+MiniMax H3,MiniMax,768p,false,11,4,44,0.49,0.57,0.43,0.33,2026-12-25,https://aivd.ai/models/minimax-h3
+MiniMax H3,MiniMax,2k,false,25,4,100,1.11,1.31,0.97,0.75,2026-12-25,https://aivd.ai/models/minimax-h3
+Kling 4.0 Flash,Kuaishou,720p,false,15,3,45,0.50,0.59,0.44,0.34,2026-12-25,https://aivd.ai/models/kling-4-0-flash
+MAGI-2,Sand AI,1080p,true,15,4,60,0.67,0.78,0.58,0.45,2026-12-25,https://aivd.ai/models/magi-2
+Seedance 2.5 Flash,ByteDance,480p,true,14,4,56,0.62,0.73,0.54,0.42,2026-12-25,https://aivd.ai/models/seedance-2-5-flash
+Seedance 2.5 Flash,ByteDance,720p,true,28,4,112,1.24,1.46,1.09,0.84,2026-12-25,https://aivd.ai/models/seedance-2-5-flash
+Kling 4.0,Kuaishou,720p,false,26,3,78,0.87,1.02,0.76,0.58,2026-12-25,https://aivd.ai/models/kling-4-0
+Kling 4.0,Kuaishou,1080p,false,38,3,114,1.27,1.49,1.11,0.85,2026-12-25,https://aivd.ai/models/kling-4-0
+Kling 4.0,Kuaishou,4k,false,89,3,267,2.96,3.49,2.59,2.00,2026-12-25,https://aivd.ai/models/kling-4-0
+Seedance 2.5,ByteDance,480p,true,21,4,84,0.93,1.10,0.81,0.63,2026-12-25,https://aivd.ai/models/seedance-2-5
+Seedance 2.5,ByteDance,720p,true,41,4,164,1.82,2.14,1.59,1.23,2026-12-25,https://aivd.ai/models/seedance-2-5
+Seedance 2.5,ByteDance,1080p,true,103,4,412,4.57,5.38,3.99,3.08,2026-12-25,https://aivd.ai/models/seedance-2-5
+Seedance 2.6,ByteDance,720p,true,44,4,176,1.95,2.30,1.71,1.32,2026-12-25,https://aivd.ai/models/seedance-2-6
+Seedance 2.6,ByteDance,1080p,true,109,4,436,4.84,5.70,4.23,3.26,2026-12-25,https://aivd.ai/models/seedance-2-6
+Seedance 2.6,ByteDance,4k,true,174,4,696,7.73,9.10,6.75,5.20,2026-12-25,https://aivd.ai/models/seedance-2-6
+Veo 3.1,Google,720p,true,76,4,304,3.37,3.97,2.95,2.27,2026-12-25,https://aivd.ai/models/veo-3-1
+Veo 3.1,Google,1080p,true,76,4,304,3.37,3.97,2.95,2.27,2026-12-25,https://aivd.ai/models/veo-3-1
+Veo 3.1,Google,4k,true,115,4,460,5.11,6.01,4.46,3.44,2026-12-25,https://aivd.ai/models/veo-3-1
