@@ -62,13 +62,24 @@ python3 estimate.py --seconds 5 --resolution 1080p
 python3 estimate.py --seconds 5 --clips 6 --audio
 ```
 
-## 5. Deep 2026 Cost & Model Guides
+## 5. Companion Open-Source Tools & Deep 2026 Cost Guides
 
+### Companion Open-Source Repos
+- **[ai-video-cost-mcp](https://github.com/CharlesHarry7/ai-video-cost-mcp)** — Zero-dependency Node.js MCP Server (`stdio` JSON-RPC 2.0) + CLI for Claude Desktop, Cursor, Antigravity & Codex to estimate live 2026 AI video budgets.
+- **[ai-video-prompt-templates-2026](https://github.com/CharlesHarry7/ai-video-prompt-templates-2026)** — Copy-paste production prompt templates & JSON shot specs for Seedance 2.6, Kling 4.5, Veo 3.1 Lite, HappyWan & Wan 3.0.
+
+### Verified Dec 2026 Cost & Model Guides
+- [AI Video Cost Per Minute (2026): Full 60-Second Budget Table Across 15 Models](https://aivd.ai/blog/ai-video-cost-per-minute-2026?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
 - [Seedance 2.6 Pricing & 4K Cost Per Clip (2026)](https://aivd.ai/blog/seedance-2-6-pricing-and-4k-cost-per-clip?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
 - [Kling 4.5 Pricing & Cost Per Second (480p Draft vs 1080p Up to 45s)](https://aivd.ai/blog/kling-4-5-pricing-cost-per-second-guide?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
 - [Seedance 2.6 vs Kling 4.5: 4K Audio vs 45s Motion & Cost Per Clip](https://aivd.ai/blog/seedance-2-6-vs-kling-4-5-benchmark-pricing?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [Kling 4.5 vs Sora 2 Alternatives & Live Pricing (2026)](https://aivd.ai/blog/kling-4-5-vs-sora-2-alternatives?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [Wan 3.0 vs Veo 3.1 Lite Pricing & Native Audio Comparison](https://aivd.ai/blog/wan-3-0-vs-veo-3-1-lite-audio-pricing?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [Vidu Q4 vs MAGI-2 Pricing & 1080p–4K Cost Comparison](https://aivd.ai/blog/vidu-q4-vs-magi-2-pricing-comparison?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
 - [HappyWan AI Video Pricing & Native Audio Breakdown](https://aivd.ai/blog/happywan-ai-video-pricing-and-cost-guide?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
 - [Higgsfield AI Pricing vs Pay-As-You-Go Alternatives (2026)](https://aivd.ai/blog/higgsfield-ai-pricing-vs-pay-as-you-go-alternatives?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [AI Video Cost for Shopify & Amazon Product Ads (2026)](https://aivd.ai/blog/ai-video-generator-for-shopify-amazon-product-ads-cost?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
+- [Free vs Paid AI Video Generators: Watermarks, Commercial Rights & Refund Rules](https://aivd.ai/blog/free-vs-paid-ai-video-watermarks-commercial-rights?utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
 - **Try without a subscription:** [$4.9 Trial Pack (375 credits, 1-year validity, Alipay/WeChat/Apple Pay/Card)](https://aivd.ai/pricing?buy=prod_aivd_pack_trial&utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
 
 *License: CC0 / Public Domain for the benchmark tables & CSV snapshots; MIT for `estimate.py`. Verified December 25, 2026.*
