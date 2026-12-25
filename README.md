@@ -72,3 +72,13 @@ python3 estimate.py --seconds 5 --clips 6 --audio
 - **Try without a subscription:** [$4.9 Trial Pack (375 credits, 1-year validity, Alipay/WeChat/Apple Pay/Card)](https://aivd.ai/pricing?buy=prod_aivd_pack_trial&utm_source=github&utm_medium=referral&utm_campaign=ai_video_pricing_benchmark)
 
 *License: CC0 / Public Domain for the benchmark tables & CSV snapshots; MIT for `estimate.py`. Verified December 25, 2026.*
+
+---
+
+## 5. Localized Guides & Deep Comparisons
+- 🇨🇳 [中文版按秒价格表（Kling 4.5 / Seedance 2.6 / Veo 3.1 / HappyWan）](./docs/zh-kling-seedance-pricing.md)
+- 🇯🇵 [日本語版 AI動画モデル秒単価ベンチマーク](./docs/ja-ai-video-pricing.md)
+- 🇰🇷 [한국어 AI 동영상 모델 초당 단가 비교표](./docs/ko-ai-video-pricing.md)
+- 🇪🇸 [Guía en Español: Precios por Segundo de Video IA (2026)](./docs/es-ai-video-pricing.md)
+- ⚔️ [Kling 4.5 vs Seedance 2.6 vs Veo 3.1 vs HappyWan Engineering Matrix](./docs/kling-4-5-vs-seedance-2-6.md)
+- 💸 [Higgsfield & Pollo AI Pay-As-You-Go Alternatives](./docs/higgsfield-pollo-alternatives.md)
