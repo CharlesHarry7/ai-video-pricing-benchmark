@@ -82,3 +82,6 @@ python3 estimate.py --seconds 5 --clips 6 --audio
 - 🇪🇸 [Guía en Español: Precios por Segundo de Video IA (2026)](./docs/es-ai-video-pricing.md)
 - ⚔️ [Kling 4.5 vs Seedance 2.6 vs Veo 3.1 vs HappyWan Engineering Matrix](./docs/kling-4-5-vs-seedance-2-6.md)
 - 💸 [Higgsfield & Pollo AI Pay-As-You-Go Alternatives](./docs/higgsfield-pollo-alternatives.md)
+- 🇩🇪 [Deutsch: KI-Videogenerator Preise pro Sekunde (2026)](./docs/de-ai-video-pricing.md)
+- 🇫🇷 [Français : Comparatif des Prix par Seconde Vidéo IA (2026)](./docs/fr-ai-video-pricing.md)
+- 🇧🇷 [Português: Preço por Segundo de Geradores de Vídeo IA (2026)](./docs/pt-ai-video-pricing.md)
